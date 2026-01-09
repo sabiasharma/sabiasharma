@@ -56,6 +56,14 @@ Right now, I’m deeply focused on **data cleaning and automation**, because cle
 - Trustworthy business decisions  
 
 ---
+## 📜 Certifications
+
+- **Google Data Analyst Professional Certificate**  
+  *Completed the comprehensive program covering data cleaning, analysis, and visualization using tools like Python, SQL, and Tableau.*
+
+- **Data Analysis Specialization – aiQuest Intelligence**  
+  *Specialized program focused on data analysis techniques, tools, and real-world project applications.*
+---
 ## 👉 Let’s Connect 
 - 🔗 **LinkedIn:** [https://www.linkedin.com/in/sabiasharma/](https://www.linkedin.com/in/sabiasharma/)
  
